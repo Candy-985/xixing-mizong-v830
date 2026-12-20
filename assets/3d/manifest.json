@@ -1,0 +1,6 @@
+[
+  {"id":"wukong","file":"wukong.glb","source":"项目自有 Blender 资产","role":"主角展示模型"},
+  {"id":"baigujing","file":"baigujing.glb","source":"项目自有 Blender 资产","role":"白骨岭敌方角色"},
+  {"id":"mist-gate","file":"mist-gate.glb","source":"项目自有 Blender 资产","role":"云雾入场门"},
+  {"id":"valley-bridge","file":"valley-bridge.glb","source":"项目自有 Blender 资产","role":"桃溪山谷桥体"}
+]
