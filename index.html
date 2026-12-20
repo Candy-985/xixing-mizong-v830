@@ -10996,8 +10996,8 @@ function scatter(bank,p,age,dir){
  const u=sat(age/.84),fade=1-ease(.24,1,u);
  const f=bank.lit,high=!bank.low&&!bank.calm;
  if(fade<=0)return;
- f.arc(p,1+2.48*(1-(1-u)**3),.095,-age,TAU,.165*fade,sun,.84*fade,0,0,false);
- f.arc(p,.61+2.12*sqrt(u),.18,age,TAU,.083,gold,fade*.84,0,0,false);
+ f.arc(p,1+2.48*(1-(1-u)**3),.095,-age,TAU,.092*fade,sun,.56*fade,0,0,false);
+ f.arc(p,.61+2.12*sqrt(u),.18,age,TAU,.045,gold,fade*.58,0,0,false);
  plasma(bank,p,1,1.8,sun,(bank.calm?.26:1.04)*(1-ease(0,.29,u)));
  for(let i=0;i<(high?89:31);i++){
    const a=i*2.39996+.33,b=rng(i+3),j=rng(i*4+16),spin=a+u*(2+11*b);
@@ -11032,8 +11032,8 @@ function drawWard(stage,v,bank,w){
   un.dissolve.value=spent?collapse*1.28:0;un.flash.value=spent?pulse(0,.12,.29,relative):0;
   for(let j=0;j<3;j++){
     const k=j*TAU/3+age*.82;
-    bank.lit.arc(a,1.06*scale,.133*scale,k,1.8,.047,sun,.96*fade,.094*scale,-.073);
-    bank.lit.arc(a,.873*scale,1.67*scale,-k,1.59,.021,gold,.91*fade,.067*scale,-.023);
+    bank.lit.arc(a,1.06*scale,.133*scale,k,1.8,.031,sun,.78*fade,.094*scale,-.073);
+    bank.lit.arc(a,.873*scale,1.67*scale,-k,1.59,.014,gold,.68*fade,.067*scale,-.023);
   }
   for(let i=0;i<(bank.low?9:27);i++){
     const y=fract(i*.618+age*.36),b=bellPoint(a,i*2.4+age*.39,y,.035);
@@ -11047,6 +11047,7 @@ function drawWard(stage,v,bank,w){
  }
  if(spent&&relative>=.16)scatter(bank,a,relative-.16,w.hits.at(-1)?.angle||0);
 }
+
 
 
 // Engraved ground seal with separate concentric arcs and radial key marks.
@@ -11138,7 +11139,7 @@ function threshold(stage,v,bank,u){
       }
    }
    if(last){
-     fx.line(last,p,.006,color,gate*.74);fx.line(last,p,.032,blue,.28*gate);
+     fx.line(last,p,.006,color,gate*.74);fx.line(last,p,.018,blue,.22*gate);
    }
    fx.sprite(p.x,p.y,p.z,.25,.35,q,blue,.082*gate,1);
    last=p;
@@ -11154,11 +11155,12 @@ function threshold(stage,v,bank,u){
  }
  for(let j=0;j<4;j++){
   const a=j*PI/2-2.16*u+yaw;
-  fx.arc(me,.93,.075,a,1.87,.061,blue,power*.71,.42*gate,-.21);
-  if(!bank.low)fx.arc(me,.81,.11,a+.61,1.61,.019,color,power*.68,.66*gate,-.194);
+  fx.arc(me,.93,.075,a,1.87,.032,blue,power*.46,.42*gate,-.21);
+  if(!bank.low)fx.arc(me,.81,.11,a+.61,1.61,.012,color,power*.52,.66*gate,-.194);
  }
  plasma(bank,me,1.05,1.03,blue,.36*gate);
 }
+
 
 
 // Procedural ink mountain panorama. Render the cliffs once at each aspect ratio.
