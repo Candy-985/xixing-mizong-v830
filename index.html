@@ -10871,8 +10871,8 @@ function runCloud(stage,v,bank,id,hidden){
  const elapsed=t-(a.sprintStart??-9);
  if(elapsed>=0&&elapsed<.52){
    const u=elapsed/.52,p=a.sprintOrigin||a,power=1-u;
-   lit.arc(p,.17+1.48*sqrt(u),.044,0,TAU,.138*power,tint,power,0,0,false);
-   lit.arc(p,.26+sqrt(u),.067,0,TAU,.036,pale,power,0,0,false);
+   lit.arc(p,.17+1.48*sqrt(u),.044,a.yaw+PI-.95,1.9,.138*power,tint,power,0,0,false);
+   lit.arc(p,.26+sqrt(u),.067,a.yaw+PI-1.05,2.1,.036,pale,power,0,0,false);
    plasma(bank,p,.14,.98,tint,.56*power);
    for(let i=0;i<(bank.low?6:19);i++){
     const k=a.yaw+PI+(rng(i)-.5)*2.56,r=(.48+1.35*rng(i+3))*u;
@@ -10880,6 +10880,7 @@ function runCloud(stage,v,bank,id,hidden){
    }
  }
 }
+
 
 
 // Bell surface parameterisation is shared by the metal, contact ripples and cracks.
